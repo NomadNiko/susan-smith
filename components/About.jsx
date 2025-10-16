@@ -1,30 +1,30 @@
 export default function About() {
     const tools = [
-        { name: 'vscode', icon: '/assets/vscode.png', },
-        { name: 'firebase', icon: '/assets/firebase.png', },
-        { name: 'mongodb', icon: '/assets/mongodb.png', },
-        { name: 'figma', icon: '/assets/figma.png', },
-        { name: 'git', icon: '/assets/git.png', },
+        { name: 'Microsoft Word', icon: '/assets/vscode.png', },
+        { name: 'Scrivener', icon: '/assets/firebase.png', },
+        { name: 'Grammarly', icon: '/assets/mongodb.png', },
+        { name: 'Google Docs', icon: '/assets/figma.png', },
+        { name: 'Notion', icon: '/assets/git.png', },
     ];
 
     const data = [
         {
-            name: 'Languages',
+            name: 'Publications',
             icon1: '/assets/code-icon.png',
             icon2: '/assets/code-icon-dark.png',
-            description: 'HTML, CSS, JavaScript React Js, Next Js',
+            description: '3 Novels, 15+ Short Stories, 50+ Articles',
         },
         {
             name: 'Education',
             icon1: '/assets/edu-icon.png',
             icon2: '/assets/edu-icon-dark.png',
-            description: 'B.Tech in Computer Science',
+            description: 'MFA Creative Writing, Columbia University',
         },
         {
-            name: 'Projects',
+            name: 'Awards',
             icon1: '/assets/project-icon.png',
             icon2: '/assets/project-icon-dark.png',
-            description: 'Built more than 5 projects',
+            description: 'O. Henry Prize, Pushcart Prize Nominee',
         },
     ];
     return (
@@ -34,7 +34,7 @@ export default function About() {
 
             <div className="flex w-full flex-col lg:flex-row items-center gap-20 my-20">
                 <div className="max-w-max mx-auto relative">
-                    <img src='/assets/user-image.png' alt="" className="w-64 sm:w-80 rounded-3xl max-w-none" />
+                    <img src='/assets/susan-profile.jpg' alt="Susan Smith" className="w-64 sm:w-80 rounded-3xl max-w-none object-cover" />
 
                     <div className="bg-white w-1/2 aspect-square absolute right-0 bottom-0 rounded-full translate-x-1/4 translate-y-1/3 shadow-[0_4px_55px_rgba(149,0,162,0.15)] flex items-center justify-center">
                         <img src="/assets/circular-text.png" alt="" className="w-full animate-spin_slow" />
@@ -42,11 +42,11 @@ export default function About() {
                     </div>
                 </div>
                 <div className="flex-1">
-                    <p className="mb-10 max-w-2xl font-Ovo">I am an experienced Frontend Developer with over a decade of professional expertise in the field. Throughout my career, I have had the privilege of collaborating with prestigious organizations, contributing to their success and growth.</p>
+                    <p className="mb-10 max-w-2xl font-Ovo">With over 15 years of experience in creative writing, I specialize in weaving narratives that resonate with the human experience. My work spans literary fiction, memoir, and cultural criticism, exploring themes of identity, memory, and belonging. I believe in the transformative power of storytelling to connect hearts and minds across diverse audiences.</p>
 
                     <ul className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-2xl">
                         {data.map((data) => (
-                            <li key={data.name} className="border border-gray-300 dark:border-white/30 rounded-xl p-6 cursor-pointer hover:bg-lightHover hover:-translate-y-1 duration-500 hover:shadow-black dark:hover:shadow-white/80 dark:hover:bg-darkHover/50">
+                            <li key={data.name} className="border-2 border-primaryYellow dark:border-primaryViolet rounded-xl p-6 cursor-pointer hover:bg-lightYellow hover:-translate-y-1 duration-500 hover:shadow-black dark:hover:shadow-white/80 dark:hover:bg-darkViolet/30">
                                 <img src={data.icon1} alt="" className="w-7 mt-3 dark:hidden" />
                                 <img src={data.icon2} alt="" className="w-7 mt-3 hidden dark:block" />
                                 <h3 className="my-4 font-semibold text-gray-700 dark:text-white">{data.name}</h3>
@@ -54,7 +54,7 @@ export default function About() {
                             </li>
                         ))}
                     </ul>
-                    <h4 className="my-6 text-gray-700 font-Ovo dark:text-white/80">Tools i use</h4>
+                    <h4 className="my-6 text-gray-700 font-Ovo dark:text-white/80">Writing Tools</h4>
 
                     <ul className="flex items-center gap-3 sm:gap-5">
                         {tools.map((tool) => (

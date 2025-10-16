@@ -21,9 +21,21 @@ module.exports = {
                 spin_slow: 'spin 6s linear infinite'
             },
             colors: {
-                lightHover: '#fcf4ff',
-                darkHover: '#2a004a',
-                darkTheme: '#11001F'
+                // Yellow palette
+                primaryYellow: '#FFD700',
+                lightYellow: '#FFF4CC',
+                darkYellow: '#FFA500',
+
+                // Violet palette
+                primaryViolet: '#7C3AED',
+                lightViolet: '#EDE9FE',
+                darkViolet: '#5B21B6',
+                deepViolet: '#4C1D95',
+
+                // Theme colors
+                lightHover: '#FFF9E6',
+                darkHover: '#5B21B6',
+                darkTheme: '#1E0A3A'
             },
             boxShadow: {
                 'black': '4px 4px 0 #000',

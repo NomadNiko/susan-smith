@@ -10,15 +10,15 @@ export default function Footer() {
                     <img src="/assets/mail_icon.png" alt="" className="w-5 dark:hidden" />
                     <img src="/assets/mail_icon_dark.png" alt="" className="w-5 hidden dark:block" />
 
-                    <a href="mailto:contact@prebuiltui.com">contact@prebuiltui.com</a>
+                    <a href="mailto:susan@susansmithwrites.com">susan@susansmithwrites.com</a>
                 </div>
             </div>
-            <div className="text-center sm:flex items-center justify-between border-t border-gray-400 mx-[10%] mt-12 py-3">
-                <p>© {new Date().getFullYear()} <a href="https://prebuiltui.com">PrebuiltUI</a>. All rights reserved.</p>
+            <div className="text-center sm:flex items-center justify-between border-t border-primaryViolet/30 dark:border-primaryYellow/30 mx-[10%] mt-12 py-3">
+                <p>© {new Date().getFullYear()} Susan Smith. All rights reserved.</p>
                 <ul className="flex items-center gap-10 justify-center mt-4 sm:mt-0">
-                    <li><a target='_blank' href="https://github.com/prebuiltui">GitHub</a></li>
-                    <li><a target='_blank' href="linkedin.com/company/prebuiltui">LinkedIn</a></li>
-                    <li><a target='_blank' href="https://x.com/prebuiltui">Twitter</a></li>
+                    <li><a target='_blank' href="https://twitter.com/susansmithwrites" className="hover:text-primaryViolet dark:hover:text-primaryYellow transition">Twitter</a></li>
+                    <li><a target='_blank' href="https://instagram.com/susansmithauthor" className="hover:text-primaryViolet dark:hover:text-primaryYellow transition">Instagram</a></li>
+                    <li><a target='_blank' href="https://linkedin.com/in/susansmithwriter" className="hover:text-primaryViolet dark:hover:text-primaryYellow transition">LinkedIn</a></li>
                 </ul>
             </div>
         </div>
